@@ -46,6 +46,7 @@ This endpoint creates a new user. If the requesting user is an owner, the result
 ##### Body
 
  * `name` - The display name of the user.
+ * `isActive` - Bool that describes if the user is active and can login (`true` [default], `false`)
  * `type` - The type of the user (`administrator`, `owner`, `user` [default]).
  * `email` - The email address of the user (must be unique).
 
@@ -53,3 +54,20 @@ This endpoint creates a new user. If the requesting user is an owner, the result
 
  * `201` - The user was successfully created.
  * `403` - You're not authorized to create this user.
+
+#### `GET /websites`
+
+Receive websites.
+
+#### `POST /websites`
+
+Creates a new website. This can currently only be executed by administrators.
+
+##### Body
+
+ * `users` - Array of user ids that can edit the website.
+ * `deployment`
+   * `method` - The method describing the deployment process (`s3` [default])
+   * `options` - Optional options for the driver.
+
+See [drivers](deployment-drivers).
