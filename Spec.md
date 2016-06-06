@@ -55,6 +55,14 @@ This endpoint creates a new user. If the requesting user is an owner, the result
  * `201` - The user was successfully created.
  * `403` - You're not authorized to create this user.
 
+#### `PUT /users/:id`
+
+Update a user. See `POST /users`.
+
+#### `DELETE /users/:id`
+
+Removes an user.
+
 #### `GET /websites`
 
 Receive websites.
@@ -66,8 +74,45 @@ Creates a new website. This can currently only be executed by administrators.
 ##### Body
 
  * `users` - Array of user ids that can edit the website.
+ * `owner` - The user id of the owner.
  * `deployment`
    * `method` - The method describing the deployment process (`s3` [default])
    * `options` - Optional options for the driver.
 
 See [drivers](deployment-drivers).
+
+#### `PUT /websites/:id`
+
+Updates an existing websites. See `POST /websites`.
+
+#### `DELETE /websites/:id`
+
+Removes a website.
+
+#### `POST /websites/:id/deploy`
+
+Deploy a new version of the page. See [deployment](deployment).
+
+##### Body
+
+This is better described in an example. See the discussion about [pages](pages) and [components](components).
+
+```js
+{
+  "pages": {
+    "my-page": "<html>My html content</html>",
+    ...
+  },
+  "objects": {
+    "blog-posts": {
+      "new": "<html>My html content</html>",
+      "edit": "..."
+    },
+    ...
+  },
+  "components": {
+    "MyComponent": "exports.render = () => {}\nexports.renderToString = () => {}",
+    ...
+  }
+}
+```
