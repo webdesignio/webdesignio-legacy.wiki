@@ -13,6 +13,11 @@
  * `website` (Id of the website, this page-template belongs to)
  * `content` The html content
 
+# `Components`
+
+ * `name` The name of the component
+ * `source` The javascript source of the component (exports `renderToString` function)
+
 # `Pages`
 
  * `name` (same as the template)
