@@ -73,27 +73,33 @@ Removes a website.
 
 Deploy a new version of the website. See [deployment](Deployment).
 
-### Body
+### Body (multipart/form-data)
 
 This is better described in an example. See the discussion about [pages](pages) and [components](components).
 
-```js
-{
-  "pages": {
-    "my-page": "<html>My html content</html>",
-    ...
-  },
-  "objects": {
-    "blog-posts": {
-      "new": "<html>My html content</html>",
-      "edit": "..."
-    },
-    ...
-  },
-  "components": {
-    "MyComponent": "exports.render = () => {}\nexports.renderToString = () => {}",
-    ...
-  },
-  "client": "..."
-}
+```
+Content-Type: multipart/form-data; boundary=---------------------------9051914041544843365972754266
+Content-Length: ...
+
+-----------------------------9051914041544843365972754266
+Content-Disposition: form-data; name="pages/my-page"; filename="my-page.html"
+Content-Type: text/html
+
+<html>
+  <head>blabla</head>
+  <body>
+    my page content
+  </body>
+</html>
+-----------------------------9051914041544843365972754266
+Content-Disposition: form-data; name="objects/my-object-type"; filename="edit.html"
+Content-Type: text/html
+
+...
+-----------------------------9051914041544843365972754266
+Content-Disposition: form-data; name="components/MyComponent"; filename="my_component.js"
+Content-Type: application/javascript
+
+...
+-----------------------------9051914041544843365972754266--
 ```
