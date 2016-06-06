@@ -93,6 +93,7 @@ This is better described in an example. See the discussion about [pages](pages) 
   "components": {
     "MyComponent": "exports.render = () => {}\nexports.renderToString = () => {}",
     ...
-  }
+  },
+  "client": "..."
 }
 ```
