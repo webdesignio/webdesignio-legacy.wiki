@@ -1,3 +1,3 @@
 Welcome to the webdesignio wiki!
 
-Your interested in the architecture? Start [here](Spec).
+You're interested in the architecture? Start [here](Spec).
