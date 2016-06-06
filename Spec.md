@@ -91,7 +91,7 @@ Removes a website.
 
 #### `POST /websites/:id/deploy`
 
-Deploy a new version of the page. See [deployment](deployment).
+Deploy a new version of the website. See [deployment](deployment).
 
 ##### Body
 
