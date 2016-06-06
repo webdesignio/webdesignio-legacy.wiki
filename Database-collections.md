@@ -4,14 +4,14 @@
 
  * `name` (e.g. `about`)
  * `website` (Id of the website, this page-template belongs to)
- * `content` Them html content
+ * `content` The html content
 
 # `ObjectTemplates`
 
  * `type` The object-type, this object-template belongs to
  * `name` (`edit` or `new`)
  * `website` (Id of the website, this page-template belongs to)
- * `content` Them html content
+ * `content` The html content
 
 # `Pages`
 
