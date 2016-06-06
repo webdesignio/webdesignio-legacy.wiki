@@ -2,16 +2,18 @@
 
 # `PageTemplates`
 
+This collection is stored in MongoDB's GridFS. It has the following metadata.
+
  * `name` (e.g. `about`)
  * `website` (Id of the website, this page-template belongs to)
- * `content` The html content
 
 # `ObjectTemplates`
+
+This collection is stored in MongoDB's GridFS. It has the following metadata.
 
  * `type` The object-type, this object-template belongs to
  * `name` (`edit` or `new`)
  * `website` (Id of the website, this page-template belongs to)
- * `content` The html content
 
 # `Components`
 
