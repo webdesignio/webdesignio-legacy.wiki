@@ -1,5 +1,3 @@
-# webdesignio specification
-
 This document describes the technical shape of the project.
 
 ## User types
