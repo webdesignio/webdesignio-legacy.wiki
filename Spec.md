@@ -1,0 +1,55 @@
+# webdesignio specification
+
+This document describes the technical shape of the project.
+
+## User types
+
+### Administrator
+
+This user-type can manage a cluster. Additionally to the actions, that an owner is capable of it has the ability to create users and websites.
+
+### Owner
+
+This user-type can manage a single site. It is capable of creating users' that are able to edit the site's pages and objects.
+
+### User
+
+This is the lowest user role. It is capable of editing sites and pages of the sites assigned to it.
+
+## API
+
+The API is a REST interface to the platform to interact with it programmatically. All routes can return a `401` status code, in case that a requesting user isn't authenticated.
+
+### Resources
+
+#### `GET /users`
+
+This resource returns the users of the platform.
+
+##### Query params
+
+ * `type` - Filter for user type (`administrator`, `owner`, `user`)
+ * `website` - Only show user for `website`
+
+##### Status codes
+
+ * `200`
+
+#### `POST /users`
+
+This endpoint creates a new user. If the requesting user is an owner, the resulting user is automatically assigned to its first website or the requested.
+
+##### Query params
+
+ * `website` - The website to assign the user to (If the requesting user is an administrator or the owner of the site).
+
+##### Body
+
+ * `name` - The display name of the user.
+ * `type` - The type of the user (`administrator`, `owner`, `user` [default]).
+ * `email` - The email address of the user (must be unique).
+
+##### Status codes
+
+ * `201` - The user was successfully created.
+ * `403` - You're not authorized to create this user.
