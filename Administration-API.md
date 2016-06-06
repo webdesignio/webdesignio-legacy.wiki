@@ -63,7 +63,7 @@ See [drivers](deployment-drivers).
 
 ## `PUT /websites/:id`
 
-Updates an existing websites. See `POST /websites`.
+Updates an existing website. See `POST /websites`.
 
 ## `DELETE /websites/:id`
 
