@@ -1,5 +1,7 @@
 # `Users`
 
+# `Websites`
+
 # `PageTemplates`
 
 This collection is stored in MongoDB's GridFS. It has the following metadata.
