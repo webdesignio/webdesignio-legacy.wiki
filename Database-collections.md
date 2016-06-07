@@ -13,7 +13,7 @@ This collection is stored in MongoDB's GridFS. It has the following metadata.
 
 This collection is stored in MongoDB's GridFS. It has the following metadata.
 
- * `filename` (`objects/blog-posts/edit` or `objects/blog-posts/new`)
+ * `filename` (`objects/<object-type>`, e.g. `objects/blog-posts`)
  * `website` (Id of the website, this page-template belongs to)
 
 # `Components`
