@@ -12,13 +12,14 @@ This collection is stored in MongoDB's GridFS. It has the following metadata.
 This collection is stored in MongoDB's GridFS. It has the following metadata.
 
  * `filename` (`objects/blog-posts/edit` or `objects/blog-posts/new`)
- * `type` The object-type, this object-template belongs to
  * `website` (Id of the website, this page-template belongs to)
 
 # `Components`
 
- * `name` The name of the component
- * `source` The javascript source of the component (exports `renderToString` function)
+This collection is stored in MongoDB's GridFS. It has the following metadata.
+
+ * `filename` The name of the component
+ * `website`
 
 # `Pages`
 
