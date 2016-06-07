@@ -1,0 +1,1 @@
+Pages are one central building block of webdesignio. A `website` consists of many pages and/or [objects](Objects). Strictly speaking, a page is just a data-set that is rendered using a page-template.
