@@ -25,7 +25,6 @@ This collection is stored in MongoDB's GridFS. It has the following metadata.
 
 # `Pages`
 
- * `name` (same as the template)
  * `data` The object with the user data
 
 # `Objects`
