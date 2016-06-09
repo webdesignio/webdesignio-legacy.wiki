@@ -12,15 +12,15 @@ webdesignio is currently under heavy development. If you want to test the actual
 
  - Change to the platform repository. And setup a test cluster:
 
-   `$ cd webdesignio/; npm i; npm start &
+   `$ cd webdesignio/; npm i; npm start &`
 
  - Now the cluster is running.
  - Go to the cli repository and link it as a binary.
 
-   `$ cd ../webdesignio-cli; npm i; npm link
+   `$ cd ../webdesignio-cli; npm i; npm link`
 
 Ok, you're set. Now you can use the cli, to send commands to the cluster. The repository contains a test project. To set it up use the following steps:
 
  - Go to the sample project and *authenticate* (currently there's no user/password needed) using:
 
-   `$ cd spec/sample; wdio login http://localhost:3000
+   `$ cd spec/sample; wdio login http://localhost:3000`
