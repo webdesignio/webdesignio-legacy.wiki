@@ -7,3 +7,9 @@ webdesignio is currently under heavy development and isn't yet usable. To test c
 # Architecture
 
 You're interested in the architecture? Start [here](Spec).
+
+# Javascript API
+
+webdesignio can be embedded into applications. A good example is the [website-boilerplate](https://github.com/webdesignio/website-boilerplate) repository which is there to form a website-developer toolkit.
+
+Check out the [API Docs](Javascript-API).
